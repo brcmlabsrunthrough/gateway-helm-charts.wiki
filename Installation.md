@@ -1,0 +1,43 @@
+This release does not include cert-manager
+
+This is a fork of the Gateway Helm Repository that is pre-configured to run on Minikube. The cluster name is minikube with a sub-domain of test.com. The following will need to be added to your hosts file.
+
+<minikube ip> jenkins.test.com nexus.test.com docker.test.com kibana.test.com grafana.test.com
+
+# Getting Started
+
+1. Start by forking this repository
+2. Navigate into the minikube folder and run restart.sh - this installs minikube
+3. Install Helm - https://helm.sh/docs/using_helm/#installing-helm
+
+* Create a cluster role    => `kubectl apply -f https://caapimci.s3-eu-west-1.amazonaws.com/clusterrole.yaml`
+* Create a service account => `kubectl create serviceaccount -n kube-system tiller`
+* Create role binding      => `kubectl create clusterrolebinding tiller-cluster-rule --clusterrole=cluster-admin --serviceaccount=kube-system:tiller`
+* Initialize Helm.         => `helm init --service-account tiller --override spec.selector.matchLabels.'name'='tiller',spec.selector.matchLabels.'app'='helm' --output yaml | sed 's@apiVersion: extensions/v1beta1@apiVersion: apps/v1@' | kubectl apply -f -`
+
+4. In a terminal/command prompt navigate into charts and run the following commands to create the CICD run time services
+
+## Jenkins, Nexus
+* `helm dep build apim-gw-cicd`
+* `helm install apim-gw-cicd --name apim-gw-cicd -f override.yaml`
+
+
+## InfluxDB and Grafana
+* `helm dep build apim-service-metrics-runtime`
+* `helm install apim-service-metrics-runtime --name apim-service-metrics-runtime -f override.yaml`
+
+## Elasticsearch and Kibana
+* `helm dep build apim-logs-runtime`
+* `helm install apim-logs-runtime --name=apim-logs-runtime -f override.yaml`
+
+## Filebeat - Forwards logs to Elasticsearch
+* `helm dep build apim-logs-shipper`
+* `helm install apim-logs-shipper --name=apim-logs-shipper`
+
+
+
+
+
+
+
+
