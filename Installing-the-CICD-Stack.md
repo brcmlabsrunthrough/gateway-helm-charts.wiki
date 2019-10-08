@@ -33,6 +33,7 @@ This is a fork of the [Gateway Helm Chart Repository](https://github.com/CAAPIM/
 
 ## Elasticsearch and Kibana
 * `helm dep build apim-logs-runtime`
+* `helm install --name apim-logs-runtime-elasticsearch-client elastic/elasticsearch --version 6.6.0-alpha1 --set clusterName=apim-logs-runtime --set nodeGroup=elasticsearch-client --set replicas=1 --set minimumMasterNodes=1 --set resources.requests.memory=1Gi --set volumeClaimTemplate.resources.requests.storage=10Gi`
 * `helm install apim-logs-runtime --name=apim-logs-runtime -f override.yaml`
 
 ## Filebeat - Forwards logs to Elasticsearch
