@@ -22,3 +22,9 @@ In this guide you will build and deploy a stateless gateway with the Gateway Dev
 * A local development environment with Java 8 and Gradle 4+ installed
 * An IDE (VS Code is used throughout this tutorial
 
+## Before you Begin:
+* Make sure kubectl is installed - https://kubernetes.io/docs/tasks/tools/install-kubectl/ 
+* Install minikube – https://kubernetes.io/docs/tasks/tools/install-minikube/
+* More info - https://kubernetes.io/docs/setup/learning-environment/minikube/
+
+
