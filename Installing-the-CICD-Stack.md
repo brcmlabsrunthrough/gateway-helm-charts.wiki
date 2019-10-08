@@ -37,6 +37,21 @@ This is a fork of the Gateway Helm Repository that is pre-configured to run on M
 * `helm install apim-logs-shipper --name=apim-logs-shipper`
 
 
+# Deploying an Ephemeral Gateway
+
+* Start by cloning this repository -> 
+[https://github.com/CAAPIM/ephemeral-gateway-skeleton-repo](https://github.com/CAAPIM/ephemeral-gateway-skeleton-repo)
+
+* Follow this guid to configure it -> [https://github.com/CAAPIM/gateway-developer-skeleton-repo/wiki/Configure-Gateway-Skeleton-Repo](https://github.com/CAAPIM/gateway-developer-skeleton-repo/wiki/Configure-Gateway-Skeleton-Repo)
+
+
+## Once you've configured your ephemeral gateway repository and have Jenkins setup then simply deploy the Gateway Helm chart
+
+* `helm dep build gateway`
+* `helm install gateway --name=gateway`
+
+
+
 
 
 
