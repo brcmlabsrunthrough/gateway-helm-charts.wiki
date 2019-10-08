@@ -1,8 +1,10 @@
 This release does not include cert-manager
 
-This is a fork of the Gateway Helm Repository that is pre-configured to run on Minikube. The cluster name is minikube with a sub-domain of test.com. The following will need to be added to your hosts file.
+This is a fork of the [Gateway Helm Chart Repository](https://github.com/CAAPIM/gateway-helm-charts) that is pre-configured to run on Minikube. The cluster name is minikube with a sub-domain of test.com. The following will need to be added to your hosts file.
 
-<minikube ip> jenkins.test.com nexus.test.com docker.test.com kibana.test.com grafana.test.com
+`<minikube ip> jenkins.test.com nexus.test.com docker.test.com kibana.test.com grafana.test.com`
+
+![](https://raw.githubusercontent.com/CAAPIM/APIM-Gateway-Developer-Tools/master/images/deploy_ci.png)
 
 # Getting Started
 
