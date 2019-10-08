@@ -46,13 +46,18 @@ This is a fork of the [Gateway Helm Chart Repository](https://github.com/CAAPIM/
 * `helm dep build apim-logs-shipper`
 * `helm install apim-logs-shipper --name=apim-logs-shipper`
 
-
 # Deploying an Ephemeral Gateway
 
+## Manual Process
 * Start by cloning this repository -> 
 [https://github.com/CAAPIM/ephemeral-gateway-skeleton-repo](https://github.com/CAAPIM/ephemeral-gateway-skeleton-repo)
 
 * Follow this guid to configure it -> [https://github.com/CAAPIM/gateway-developer-skeleton-repo/wiki/Configure-Gateway-Skeleton-Repo](https://github.com/CAAPIM/gateway-developer-skeleton-repo/wiki/Configure-Gateway-Skeleton-Repo)
+
+## Pre-configured Repository (fork or clone)
+* `git clone https://github.com/brcmlabsrunthrough/ephemeral-gateway-skeleton-repo.git`
+* `cd ephemeral-gateway-skeleton-repo` or open the folder in and IDE (i.e. VS Code)
+* Load a valid API Gateway v9.* called 'license.xml' into /docker
 
 ### Configure Jenkins UI
 * [https://github.com/CAAPIM/gateway-helm-charts/wiki/Install-Instructions#configure-jenkins-ui](https://github.com/CAAPIM/gateway-helm-charts/wiki/Install-Instructions#configure-jenkins-ui)
