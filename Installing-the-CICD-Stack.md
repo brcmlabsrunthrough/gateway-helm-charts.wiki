@@ -26,6 +26,8 @@ This is a fork of the [Gateway Helm Chart Repository](https://github.com/CAAPIM/
 ### Configure Jenkins UI
 * [https://github.com/CAAPIM/gateway-helm-charts/wiki/Install-Instructions#configure-jenkins-ui](https://github.com/CAAPIM/gateway-helm-charts/wiki/Install-Instructions#configure-jenkins-ui)
 
+![](https://raw.githubusercontent.com/CAAPIM/APIM-Gateway-Developer-Tools/master/images/logs_metrics_ra.png)
+
 ## InfluxDB and Grafana
 * `helm dep build apim-service-metrics-runtime`
 * `helm install apim-service-metrics-runtime --name apim-service-metrics-runtime -f override.yaml`
