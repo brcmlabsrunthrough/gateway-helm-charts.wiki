@@ -1,8 +1,6 @@
 This release does not include cert-manager
 
-This is a fork of the [Gateway Helm Chart Repository](https://github.com/CAAPIM/gateway-helm-charts) that is pre-configured to run on Minikube. The cluster name is minikube with a sub-domain of test.com. The following will need to be added to your hosts file.
-
-`<minikube ip> jenkins.test.com nexus.test.com docker.test.com kibana.test.com grafana.test.com`
+This is a fork of the [Gateway Helm Chart Repository](https://github.com/CAAPIM/gateway-helm-charts) that is pre-configured to run on Minikube. The cluster name is minikube with a sub-domain of test.com. 
 
 # CICD Stack
 ![](https://raw.githubusercontent.com/CAAPIM/APIM-Gateway-Developer-Tools/master/images/deploy_ci.png)
@@ -14,6 +12,11 @@ This is a fork of the [Gateway Helm Chart Repository](https://github.com/CAAPIM/
 * `git clone https://github.com/brcmlabsrunthrough/gateway-helm-charts.git`
 * `cd gateway-helm-charts`
 3. Navigate into the minikube folder and run restart.sh - this installs minikube with some pre-configured parameters
+
+>The following will need to be added to your hosts file.
+* `minikube ip ==> outputs something like 192.168.99.109`
+* `<minikube ip> jenkins.test.com nexus.test.com docker.test.com kibana.test.com grafana.test.com`
+
 4. Install Helm - https://helm.sh/docs/using_helm/#installing-helm
 
 * Create a cluster role    => `kubectl apply -f https://caapimci.s3-eu-west-1.amazonaws.com/clusterrole.yaml`
