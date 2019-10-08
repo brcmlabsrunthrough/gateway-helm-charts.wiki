@@ -24,10 +24,6 @@ This is a fork of the [Gateway Helm Chart Repository](https://github.com/CAAPIM/
 * `helm dep build apim-gw-cicd`
 * `helm install apim-gw-cicd --name apim-gw-cicd -f override.yaml`
 
-### Configure Jenkins UI
-* [https://github.com/CAAPIM/gateway-helm-charts/wiki/Install-Instructions#configure-jenkins-ui](https://github.com/CAAPIM/gateway-helm-charts/wiki/Install-Instructions#configure-jenkins-ui)
-
-
 # Service Metrics Stack
 ![](https://raw.githubusercontent.com/CAAPIM/APIM-Gateway-Developer-Tools/master/images/logs_metrics_ra.png)
 
@@ -51,6 +47,8 @@ This is a fork of the [Gateway Helm Chart Repository](https://github.com/CAAPIM/
 
 * Follow this guid to configure it -> [https://github.com/CAAPIM/gateway-developer-skeleton-repo/wiki/Configure-Gateway-Skeleton-Repo](https://github.com/CAAPIM/gateway-developer-skeleton-repo/wiki/Configure-Gateway-Skeleton-Repo)
 
+### Configure Jenkins UI
+* [https://github.com/CAAPIM/gateway-helm-charts/wiki/Install-Instructions#configure-jenkins-ui](https://github.com/CAAPIM/gateway-helm-charts/wiki/Install-Instructions#configure-jenkins-ui)
 
 ## Once you've configured your ephemeral gateway repository and have Jenkins setup then simply deploy the Gateway Helm chart
 
