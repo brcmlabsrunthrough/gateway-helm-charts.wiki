@@ -21,6 +21,8 @@ This is a fork of the Gateway Helm Repository that is pre-configured to run on M
 * `helm dep build apim-gw-cicd`
 * `helm install apim-gw-cicd --name apim-gw-cicd -f override.yaml`
 
+### Configure Jenkins UI
+* [https://github.com/CAAPIM/gateway-helm-charts/wiki/Install-Instructions#configure-jenkins-ui](https://github.com/CAAPIM/gateway-helm-charts/wiki/Install-Instructions#configure-jenkins-ui)
 
 ## InfluxDB and Grafana
 * `helm dep build apim-service-metrics-runtime`
