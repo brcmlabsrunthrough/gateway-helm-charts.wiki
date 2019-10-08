@@ -4,6 +4,7 @@ This is a fork of the [Gateway Helm Chart Repository](https://github.com/CAAPIM/
 
 `<minikube ip> jenkins.test.com nexus.test.com docker.test.com kibana.test.com grafana.test.com`
 
+# CICD Stack
 ![](https://raw.githubusercontent.com/CAAPIM/APIM-Gateway-Developer-Tools/master/images/deploy_ci.png)
 
 # Getting Started
@@ -26,6 +27,8 @@ This is a fork of the [Gateway Helm Chart Repository](https://github.com/CAAPIM/
 ### Configure Jenkins UI
 * [https://github.com/CAAPIM/gateway-helm-charts/wiki/Install-Instructions#configure-jenkins-ui](https://github.com/CAAPIM/gateway-helm-charts/wiki/Install-Instructions#configure-jenkins-ui)
 
+
+# Service Metrics Stack
 ![](https://raw.githubusercontent.com/CAAPIM/APIM-Gateway-Developer-Tools/master/images/logs_metrics_ra.png)
 
 ## InfluxDB and Grafana
