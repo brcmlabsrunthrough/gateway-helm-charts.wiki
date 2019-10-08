@@ -10,8 +10,11 @@ This is a fork of the [Gateway Helm Chart Repository](https://github.com/CAAPIM/
 # Getting Started
 
 1. Start by forking this repository
-2. Navigate into the minikube folder and run restart.sh - this installs minikube
-3. Install Helm - https://helm.sh/docs/using_helm/#installing-helm
+2. Clone the repo to your local machine
+* `git clone https://github.com/brcmlabsrunthrough/gateway-helm-charts.git`
+* `cd gateway-helm-charts`
+3. Navigate into the minikube folder and run restart.sh - this installs minikube with some pre-configured parameters
+4. Install Helm - https://helm.sh/docs/using_helm/#installing-helm
 
 * Create a cluster role    => `kubectl apply -f https://caapimci.s3-eu-west-1.amazonaws.com/clusterrole.yaml`
 * Create a service account => `kubectl create serviceaccount -n kube-system tiller`
