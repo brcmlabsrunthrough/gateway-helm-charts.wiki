@@ -67,6 +67,13 @@ This is a fork of the [Gateway Helm Chart Repository](https://github.com/CAAPIM/
 * `helm dep build gateway`
 * `helm install gateway --name=gateway`
 
+## All done!
+
+What you should have is a basic ephemeral environment that isn't automated. You can inspect the status of your deployments using kubectl and helm. Once all is up you can your Gateway services and view logs and metrics via Grafana and Kibana.
+
+This guide may be updated in the future with additional tools included.
+
+
 
 
 
