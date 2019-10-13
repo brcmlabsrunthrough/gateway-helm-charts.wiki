@@ -1,4 +1,4 @@
-This release does not include cert-manager
+This release does currently not include cert-manager or Weave Flux (GitOps).
 
 This is a fork of the [Gateway Helm Chart Repository](https://github.com/CAAPIM/gateway-helm-charts) that is pre-configured to run on Minikube. The cluster name is minikube with a sub-domain of test.com. 
 
